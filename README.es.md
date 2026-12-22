@@ -24,7 +24,9 @@ Sigue el idioma del sistema: inglés, portugués, español, francés, alemán, i
 
 ## Instalar
 
-Requiere GNOME 51. Hecho y probado en Fedora 45 con Wayland.
+Hecho para GNOME 51 y probado solo en Fedora 45 con Wayland.
+
+> ⚠️ No se ha probado en otras versiones de GNOME, pero puede que funcione. Para intentarlo por tu cuenta y riesgo, añade tu versión a `shell-version` en `extensao/metadata.json` antes de instalar. Por ejemplo: `["50", "51"]`.
 
 ```bash
 sudo dnf install python3-gobject gtk4 libadwaita vte291-gtk4 pipewire-utils gettext

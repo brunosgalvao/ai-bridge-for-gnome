@@ -24,7 +24,9 @@ Claude Code、Google Antigravity、Codex、OpenCode は自分の状態を通知�
 
 ## インストール
 
-GNOME 51 が必要です。Fedora 45(Wayland)で開発・テストしています。
+GNOME 51 向けに作られ、Fedora 45(Wayland)でのみテストしています。
+
+> ⚠️ ほかの GNOME バージョンではテストしていませんが、動く可能性はあります。自己責任で試す場合は、インストール前に `extensao/metadata.json` の `shell-version` に自分のバージョンを追加してください(例: `["50", "51"]`)。
 
 ```bash
 sudo dnf install python3-gobject gtk4 libadwaita vte291-gtk4 pipewire-utils gettext
