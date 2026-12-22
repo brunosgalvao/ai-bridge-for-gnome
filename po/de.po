@@ -1,0 +1,304 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Bridge for GNOME\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Open or hide the conversation"
+msgstr "Unterhaltung öffnen oder ausblenden"
+
+msgid "Show or put away the ball"
+msgstr "Kugel anzeigen oder verstauen"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Claude: continue the last conversation"
+msgstr "Claude: letzte Unterhaltung fortsetzen"
+
+msgid "Could not open: %s"
+msgstr "Konnte nicht geöffnet werden: %s"
+
+msgid "Conversation ended."
+msgstr "Unterhaltung beendet."
+
+msgid "Press Enter to open it again."
+msgstr "Zum erneuten Öffnen die Eingabetaste drücken."
+
+msgid "Open in a new tab"
+msgstr "In neuem Tab öffnen"
+
+msgid "New tab"
+msgstr "Neuer Tab"
+
+msgid "Hide into the ball"
+msgstr "In die Kugel ausblenden"
+
+msgid "Close and end the conversations"
+msgstr "Schließen und Unterhaltungen beenden"
+
+msgid "None"
+msgstr "Keiner"
+
+msgid "Simple"
+msgstr "Schlicht"
+
+msgid "Simple, two notes"
+msgstr "Schlicht, zwei Töne"
+
+msgid "Chord"
+msgstr "Akkord"
+
+msgid "Bell"
+msgstr "Glocke"
+
+msgid "Drop"
+msgstr "Tropfen"
+
+msgid "Call"
+msgstr "Ruf"
+
+msgid "Claude Code default"
+msgstr "Standard von Claude Code"
+
+msgid "Appearance"
+msgstr "Erscheinungsbild"
+
+msgid "Changes show up right away."
+msgstr "Änderungen sind sofort sichtbar."
+
+msgid "Theme"
+msgstr "Design"
+
+msgid "Dark ball"
+msgstr "Dunkle Kugel"
+
+msgid "When off, the center is light"
+msgstr "Wenn aus, ist die Mitte hell"
+
+msgid "AI symbol in the middle"
+msgstr "KI-Symbol in der Mitte"
+
+msgid "Shown while it thinks or when the answer is ready"
+msgstr "Erscheint, während sie denkt oder wenn die Antwort fertig ist"
+
+msgid "Size on the desktop"
+msgstr "Größe auf dem Schreibtisch"
+
+msgid "Size in the top bar"
+msgstr "Größe in der oberen Leiste"
+
+msgid "Background opacity (%)"
+msgstr "Deckkraft des Hintergrunds (%)"
+
+msgid "Rounded corners"
+msgstr "Abgerundete Ecken"
+
+msgid "Font"
+msgstr "Schrift"
+
+msgid "Connection"
+msgstr "Verbindung"
+
+msgid "AIs on this computer"
+msgstr "KIs auf diesem Rechner"
+
+msgid "They appear under the + button of the conversation. To sign in, open the AI there."
+msgstr "Sie erscheinen unter der Schaltfläche + der Unterhaltung. Zum Anmelden die KI dort öffnen."
+
+msgid "Check again"
+msgstr "Erneut prüfen"
+
+msgid "Add another AI"
+msgstr "Weitere KI hinzufügen"
+
+msgid "Works with any AI that opens in a terminal. The command is what you would type there."
+msgstr "Für jede KI, die im Terminal läuft. Der Befehl ist der, den Sie dort eingeben würden."
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Command"
+msgstr "Befehl"
+
+msgid "Add"
+msgstr "Hinzufügen"
+
+msgid "Main AI"
+msgstr "Haupt-KI"
+
+msgid "Command not found: %s"
+msgstr "Befehl nicht gefunden: %s"
+
+msgid "Remove from the list"
+msgstr "Aus der Liste entfernen"
+
+msgid "Others you can install"
+msgstr "Weitere, die Sie installieren können"
+
+msgid "Once installed, they appear here on their own"
+msgstr "Nach der Installation erscheinen sie hier von selbst"
+
+msgid "How to install"
+msgstr "Installationsanleitung"
+
+msgid "When opening"
+msgstr "Beim Öffnen"
+
+msgid "Applies to the next tabs."
+msgstr "Gilt für die nächsten Tabs."
+
+msgid "Claude model"
+msgstr "Claude-Modell"
+
+msgid "Continue the last Claude conversation"
+msgstr "Letzte Claude-Unterhaltung fortsetzen"
+
+msgid "Resumes the most recent conversation in the folder, even one from another terminal"
+msgstr "Setzt die neueste Unterhaltung im Ordner fort, auch aus einem anderen Terminal"
+
+msgid "Working folder"
+msgstr "Arbeitsordner"
+
+msgid "Home folder"
+msgstr "Persönlicher Ordner"
+
+msgid "Installed"
+msgstr "Installiert"
+
+msgid "Checking…"
+msgstr "Wird geprüft …"
+
+msgid "Account connected"
+msgstr "Konto verbunden"
+
+msgid "Installed, no account connected"
+msgstr "Installiert, kein Konto verbunden"
+
+msgid "Behavior"
+msgstr "Verhalten"
+
+msgid "Top bar"
+msgstr "Obere Leiste"
+
+msgid "Use only the top bar"
+msgstr "Nur die obere Leiste verwenden"
+
+msgid "The ball never appears on the desktop and the conversation opens attached to the bar"
+msgstr "Die Kugel erscheint nie auf dem Schreibtisch und die Unterhaltung öffnet sich an der Leiste"
+
+msgid "Ball in the top bar"
+msgstr "Kugel in der oberen Leiste"
+
+msgid "When off, the one on the desktop is always shown"
+msgstr "Wenn aus, ist die auf dem Schreibtisch immer sichtbar"
+
+msgid "When you click it"
+msgstr "Beim Anklicken"
+
+msgid "Open the conversation"
+msgstr "Unterhaltung öffnen"
+
+msgid "Conversation speed"
+msgstr "Geschwindigkeit der Unterhaltung"
+
+msgid "When hiding"
+msgstr "Beim Ausblenden"
+
+msgid "Slow"
+msgstr "Langsam"
+
+msgid "Instant"
+msgstr "Sofort"
+
+msgid "Sounds"
+msgstr "Töne"
+
+msgid "When you change the volume or the sound, it plays for you to hear."
+msgstr "Beim Ändern von Lautstärke oder Ton wird er zum Anhören abgespielt."
+
+msgid "Play sounds"
+msgstr "Mit Ton benachrichtigen"
+
+msgid "Volume"
+msgstr "Lautstärke"
+
+msgid "Low"
+msgstr "Leise"
+
+msgid "High"
+msgstr "Laut"
+
+msgid "When the answer arrives"
+msgstr "Wenn die Antwort da ist"
+
+msgid "When the AI asks for permission"
+msgstr "Wenn die KI um Erlaubnis bittet"
+
+msgid "Only while the conversation is hidden"
+msgstr "Nur bei ausgeblendeter Unterhaltung"
+
+msgid "When off, it also plays while it is open"
+msgstr "Wenn aus, ertönt er auch bei geöffneter Unterhaltung"
+
+msgid "Desktop and conversation"
+msgstr "Schreibtisch und Unterhaltung"
+
+msgid "Start with the ball on the desktop"
+msgstr "Mit der Kugel auf dem Schreibtisch starten"
+
+msgid "When off, only the one in the bar appears at login"
+msgstr "Wenn aus, erscheint beim Anmelden nur die in der Leiste"
+
+msgid "Ball always on top"
+msgstr "Kugel immer im Vordergrund"
+
+msgid "When off, it stays on the desktop, behind the windows"
+msgstr "Wenn aus, bleibt sie auf dem Schreibtisch hinter den Fenstern"
+
+msgid "Detached conversation"
+msgstr "Losgelöste Unterhaltung"
+
+msgid "When off, it always opens next to the ball and follows it"
+msgstr "Wenn aus, öffnet sie sich immer neben der Kugel und folgt ihr"
+
+msgid "Open the conversation at login"
+msgstr "Unterhaltung beim Anmelden öffnen"
+
+msgid "When off, it opens on the first click on the ball"
+msgstr "Wenn aus, öffnet sie sich beim ersten Klick auf die Kugel"
+
+msgid "Shortcut"
+msgstr "Tastenkürzel"
+
+msgid "Opens or hides the conversation"
+msgstr "Öffnet die Unterhaltung oder blendet sie aus"
+
+msgid "Move the ball back to the corner of the screen"
+msgstr "Kugel zurück in die Bildschirmecke setzen"
+
+msgid "New shortcut"
+msgstr "Neues Tastenkürzel"
+
+msgid "Press the keys, for example Super+C. Esc cancels."
+msgstr "Tasten drücken, zum Beispiel Super+C. Esc bricht ab."
+
+msgid "Graphite"
+msgstr "Graphit"
+
+msgid "Midnight"
+msgstr "Mitternacht"
+
+msgid "Purple and pink"
+msgstr "Lila und Rosa"
+
+msgid "Forest"
+msgstr "Wald"
+
+msgid "Black"
+msgstr "Schwarz"
+
+msgid "Claude Code and other AIs on your desktop"
+msgstr "Claude Code und andere KIs auf Ihrem Schreibtisch"

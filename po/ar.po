@@ -1,0 +1,304 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Bridge for GNOME\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Open or hide the conversation"
+msgstr "فتح المحادثة أو إخفاؤها"
+
+msgid "Show or put away the ball"
+msgstr "إظهار الكرة أو إخفاؤها"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Claude: continue the last conversation"
+msgstr "Claude: متابعة آخر محادثة"
+
+msgid "Could not open: %s"
+msgstr "تعذّر الفتح: %s"
+
+msgid "Conversation ended."
+msgstr "انتهت المحادثة."
+
+msgid "Press Enter to open it again."
+msgstr "اضغط Enter لفتحها من جديد."
+
+msgid "Open in a new tab"
+msgstr "فتح في لسان جديد"
+
+msgid "New tab"
+msgstr "لسان جديد"
+
+msgid "Hide into the ball"
+msgstr "إخفاء في الكرة"
+
+msgid "Close and end the conversations"
+msgstr "إغلاق وإنهاء المحادثات"
+
+msgid "None"
+msgstr "بلا صوت"
+
+msgid "Simple"
+msgstr "بسيط"
+
+msgid "Simple, two notes"
+msgstr "بسيط، نغمتان"
+
+msgid "Chord"
+msgstr "تآلف نغمي"
+
+msgid "Bell"
+msgstr "جرس"
+
+msgid "Drop"
+msgstr "قطرة"
+
+msgid "Call"
+msgstr "نداء"
+
+msgid "Claude Code default"
+msgstr "الافتراضي في Claude Code"
+
+msgid "Appearance"
+msgstr "المظهر"
+
+msgid "Changes show up right away."
+msgstr "تظهر التغييرات فورًا."
+
+msgid "Theme"
+msgstr "السمة"
+
+msgid "Dark ball"
+msgstr "كرة داكنة"
+
+msgid "When off, the center is light"
+msgstr "عند الإيقاف يكون الوسط فاتحًا"
+
+msgid "AI symbol in the middle"
+msgstr "رمز الذكاء الاصطناعي في الوسط"
+
+msgid "Shown while it thinks or when the answer is ready"
+msgstr "يظهر أثناء التفكير أو عندما تكون الإجابة جاهزة"
+
+msgid "Size on the desktop"
+msgstr "الحجم على سطح المكتب"
+
+msgid "Size in the top bar"
+msgstr "الحجم في الشريط العلوي"
+
+msgid "Background opacity (%)"
+msgstr "عتامة الخلفية (%)"
+
+msgid "Rounded corners"
+msgstr "زوايا مستديرة"
+
+msgid "Font"
+msgstr "الخط"
+
+msgid "Connection"
+msgstr "الاتصال"
+
+msgid "AIs on this computer"
+msgstr "أدوات الذكاء الاصطناعي على هذا الحاسوب"
+
+msgid "They appear under the + button of the conversation. To sign in, open the AI there."
+msgstr "تظهر في زر + في المحادثة. لتسجيل الدخول، افتح الأداة من هناك."
+
+msgid "Check again"
+msgstr "التحقق مجددًا"
+
+msgid "Add another AI"
+msgstr "إضافة أداة ذكاء اصطناعي أخرى"
+
+msgid "Works with any AI that opens in a terminal. The command is what you would type there."
+msgstr "تصلح لأي أداة ذكاء اصطناعي تعمل في الطرفية. الأمر هو ما كنت ستكتبه هناك."
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Command"
+msgstr "الأمر"
+
+msgid "Add"
+msgstr "إضافة"
+
+msgid "Main AI"
+msgstr "الأداة الرئيسية"
+
+msgid "Command not found: %s"
+msgstr "الأمر غير موجود: %s"
+
+msgid "Remove from the list"
+msgstr "إزالة من القائمة"
+
+msgid "Others you can install"
+msgstr "أدوات أخرى يمكنك تثبيتها"
+
+msgid "Once installed, they appear here on their own"
+msgstr "بعد تثبيتها تظهر هنا تلقائيًا"
+
+msgid "How to install"
+msgstr "طريقة التثبيت"
+
+msgid "When opening"
+msgstr "عند الفتح"
+
+msgid "Applies to the next tabs."
+msgstr "يسري على الألسنة التالية."
+
+msgid "Claude model"
+msgstr "نموذج Claude"
+
+msgid "Continue the last Claude conversation"
+msgstr "متابعة آخر محادثة مع Claude"
+
+msgid "Resumes the most recent conversation in the folder, even one from another terminal"
+msgstr "يستأنف أحدث محادثة في المجلد، حتى لو كانت من طرفية أخرى"
+
+msgid "Working folder"
+msgstr "مجلد العمل"
+
+msgid "Home folder"
+msgstr "المجلد الشخصي"
+
+msgid "Installed"
+msgstr "مثبّت"
+
+msgid "Checking…"
+msgstr "جارٍ التحقق…"
+
+msgid "Account connected"
+msgstr "الحساب متصل"
+
+msgid "Installed, no account connected"
+msgstr "مثبّت، لا يوجد حساب متصل"
+
+msgid "Behavior"
+msgstr "السلوك"
+
+msgid "Top bar"
+msgstr "الشريط العلوي"
+
+msgid "Use only the top bar"
+msgstr "استخدام الشريط العلوي فقط"
+
+msgid "The ball never appears on the desktop and the conversation opens attached to the bar"
+msgstr "لا تظهر الكرة على سطح المكتب أبدًا وتُفتح المحادثة ملتصقة بالشريط"
+
+msgid "Ball in the top bar"
+msgstr "كرة في الشريط العلوي"
+
+msgid "When off, the one on the desktop is always shown"
+msgstr "عند الإيقاف تبقى كرة سطح المكتب ظاهرة دائمًا"
+
+msgid "When you click it"
+msgstr "عند النقر عليها"
+
+msgid "Open the conversation"
+msgstr "فتح المحادثة"
+
+msgid "Conversation speed"
+msgstr "سرعة المحادثة"
+
+msgid "When hiding"
+msgstr "عند الإخفاء"
+
+msgid "Slow"
+msgstr "بطيء"
+
+msgid "Instant"
+msgstr "فوري"
+
+msgid "Sounds"
+msgstr "الأصوات"
+
+msgid "When you change the volume or the sound, it plays for you to hear."
+msgstr "عند تغيير مستوى الصوت أو النغمة، تُشغَّل لتسمعها."
+
+msgid "Play sounds"
+msgstr "التنبيه بالصوت"
+
+msgid "Volume"
+msgstr "مستوى الصوت"
+
+msgid "Low"
+msgstr "منخفض"
+
+msgid "High"
+msgstr "مرتفع"
+
+msgid "When the answer arrives"
+msgstr "عند وصول الإجابة"
+
+msgid "When the AI asks for permission"
+msgstr "عندما يطلب الذكاء الاصطناعي الإذن"
+
+msgid "Only while the conversation is hidden"
+msgstr "فقط عندما تكون المحادثة مخفية"
+
+msgid "When off, it also plays while it is open"
+msgstr "عند الإيقاف يعمل الصوت أيضًا وهي مفتوحة"
+
+msgid "Desktop and conversation"
+msgstr "سطح المكتب والمحادثة"
+
+msgid "Start with the ball on the desktop"
+msgstr "البدء بالكرة على سطح المكتب"
+
+msgid "When off, only the one in the bar appears at login"
+msgstr "عند الإيقاف تظهر كرة الشريط فقط عند تسجيل الدخول"
+
+msgid "Ball always on top"
+msgstr "الكرة دائمًا في المقدمة"
+
+msgid "When off, it stays on the desktop, behind the windows"
+msgstr "عند الإيقاف تبقى على سطح المكتب خلف النوافذ"
+
+msgid "Detached conversation"
+msgstr "محادثة منفصلة"
+
+msgid "When off, it always opens next to the ball and follows it"
+msgstr "عند الإيقاف تُفتح دائمًا بجانب الكرة وتتبعها"
+
+msgid "Open the conversation at login"
+msgstr "فتح المحادثة عند تسجيل الدخول"
+
+msgid "When off, it opens on the first click on the ball"
+msgstr "عند الإيقاف تُفتح عند أول نقرة على الكرة"
+
+msgid "Shortcut"
+msgstr "اختصار"
+
+msgid "Opens or hides the conversation"
+msgstr "يفتح المحادثة أو يخفيها"
+
+msgid "Move the ball back to the corner of the screen"
+msgstr "إعادة الكرة إلى زاوية الشاشة"
+
+msgid "New shortcut"
+msgstr "اختصار جديد"
+
+msgid "Press the keys, for example Super+C. Esc cancels."
+msgstr "اضغط المفاتيح، مثل Super+C. يلغي Esc العملية."
+
+msgid "Graphite"
+msgstr "غرافيت"
+
+msgid "Midnight"
+msgstr "منتصف الليل"
+
+msgid "Purple and pink"
+msgstr "بنفسجي ووردي"
+
+msgid "Forest"
+msgstr "غابة"
+
+msgid "Black"
+msgstr "أسود"
+
+msgid "Claude Code and other AIs on your desktop"
+msgstr "Claude Code وأدوات ذكاء اصطناعي أخرى على سطح مكتبك"

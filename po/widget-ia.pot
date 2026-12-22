@@ -1,0 +1,304 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Bridge for GNOME\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Open or hide the conversation"
+msgstr ""
+
+msgid "Show or put away the ball"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Claude: continue the last conversation"
+msgstr ""
+
+msgid "Could not open: %s"
+msgstr ""
+
+msgid "Conversation ended."
+msgstr ""
+
+msgid "Press Enter to open it again."
+msgstr ""
+
+msgid "Open in a new tab"
+msgstr ""
+
+msgid "New tab"
+msgstr ""
+
+msgid "Hide into the ball"
+msgstr ""
+
+msgid "Close and end the conversations"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Simple"
+msgstr ""
+
+msgid "Simple, two notes"
+msgstr ""
+
+msgid "Chord"
+msgstr ""
+
+msgid "Bell"
+msgstr ""
+
+msgid "Drop"
+msgstr ""
+
+msgid "Call"
+msgstr ""
+
+msgid "Claude Code default"
+msgstr ""
+
+msgid "Appearance"
+msgstr ""
+
+msgid "Changes show up right away."
+msgstr ""
+
+msgid "Theme"
+msgstr ""
+
+msgid "Dark ball"
+msgstr ""
+
+msgid "When off, the center is light"
+msgstr ""
+
+msgid "AI symbol in the middle"
+msgstr ""
+
+msgid "Shown while it thinks or when the answer is ready"
+msgstr ""
+
+msgid "Size on the desktop"
+msgstr ""
+
+msgid "Size in the top bar"
+msgstr ""
+
+msgid "Background opacity (%)"
+msgstr ""
+
+msgid "Rounded corners"
+msgstr ""
+
+msgid "Font"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
+msgid "AIs on this computer"
+msgstr ""
+
+msgid "They appear under the + button of the conversation. To sign in, open the AI there."
+msgstr ""
+
+msgid "Check again"
+msgstr ""
+
+msgid "Add another AI"
+msgstr ""
+
+msgid "Works with any AI that opens in a terminal. The command is what you would type there."
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Command"
+msgstr ""
+
+msgid "Add"
+msgstr ""
+
+msgid "Main AI"
+msgstr ""
+
+msgid "Command not found: %s"
+msgstr ""
+
+msgid "Remove from the list"
+msgstr ""
+
+msgid "Others you can install"
+msgstr ""
+
+msgid "Once installed, they appear here on their own"
+msgstr ""
+
+msgid "How to install"
+msgstr ""
+
+msgid "When opening"
+msgstr ""
+
+msgid "Applies to the next tabs."
+msgstr ""
+
+msgid "Claude model"
+msgstr ""
+
+msgid "Continue the last Claude conversation"
+msgstr ""
+
+msgid "Resumes the most recent conversation in the folder, even one from another terminal"
+msgstr ""
+
+msgid "Working folder"
+msgstr ""
+
+msgid "Home folder"
+msgstr ""
+
+msgid "Installed"
+msgstr ""
+
+msgid "Checking…"
+msgstr ""
+
+msgid "Account connected"
+msgstr ""
+
+msgid "Installed, no account connected"
+msgstr ""
+
+msgid "Behavior"
+msgstr ""
+
+msgid "Top bar"
+msgstr ""
+
+msgid "Use only the top bar"
+msgstr ""
+
+msgid "The ball never appears on the desktop and the conversation opens attached to the bar"
+msgstr ""
+
+msgid "Ball in the top bar"
+msgstr ""
+
+msgid "When off, the one on the desktop is always shown"
+msgstr ""
+
+msgid "When you click it"
+msgstr ""
+
+msgid "Open the conversation"
+msgstr ""
+
+msgid "Conversation speed"
+msgstr ""
+
+msgid "When hiding"
+msgstr ""
+
+msgid "Slow"
+msgstr ""
+
+msgid "Instant"
+msgstr ""
+
+msgid "Sounds"
+msgstr ""
+
+msgid "When you change the volume or the sound, it plays for you to hear."
+msgstr ""
+
+msgid "Play sounds"
+msgstr ""
+
+msgid "Volume"
+msgstr ""
+
+msgid "Low"
+msgstr ""
+
+msgid "High"
+msgstr ""
+
+msgid "When the answer arrives"
+msgstr ""
+
+msgid "When the AI asks for permission"
+msgstr ""
+
+msgid "Only while the conversation is hidden"
+msgstr ""
+
+msgid "When off, it also plays while it is open"
+msgstr ""
+
+msgid "Desktop and conversation"
+msgstr ""
+
+msgid "Start with the ball on the desktop"
+msgstr ""
+
+msgid "When off, only the one in the bar appears at login"
+msgstr ""
+
+msgid "Ball always on top"
+msgstr ""
+
+msgid "When off, it stays on the desktop, behind the windows"
+msgstr ""
+
+msgid "Detached conversation"
+msgstr ""
+
+msgid "When off, it always opens next to the ball and follows it"
+msgstr ""
+
+msgid "Open the conversation at login"
+msgstr ""
+
+msgid "When off, it opens on the first click on the ball"
+msgstr ""
+
+msgid "Shortcut"
+msgstr ""
+
+msgid "Opens or hides the conversation"
+msgstr ""
+
+msgid "Move the ball back to the corner of the screen"
+msgstr ""
+
+msgid "New shortcut"
+msgstr ""
+
+msgid "Press the keys, for example Super+C. Esc cancels."
+msgstr ""
+
+msgid "Graphite"
+msgstr ""
+
+msgid "Midnight"
+msgstr ""
+
+msgid "Purple and pink"
+msgstr ""
+
+msgid "Forest"
+msgstr ""
+
+msgid "Black"
+msgstr ""
+
+msgid "Claude Code and other AIs on your desktop"
+msgstr ""

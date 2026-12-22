@@ -1,0 +1,304 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Bridge for GNOME\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Open or hide the conversation"
+msgstr "대화 열기 또는 숨기기"
+
+msgid "Show or put away the ball"
+msgstr "공 표시 또는 치우기"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Claude: continue the last conversation"
+msgstr "Claude: 마지막 대화 계속하기"
+
+msgid "Could not open: %s"
+msgstr "열 수 없음: %s"
+
+msgid "Conversation ended."
+msgstr "대화가 종료되었습니다."
+
+msgid "Press Enter to open it again."
+msgstr "다시 열려면 Enter 키를 누르세요."
+
+msgid "Open in a new tab"
+msgstr "새 탭에서 열기"
+
+msgid "New tab"
+msgstr "새 탭"
+
+msgid "Hide into the ball"
+msgstr "공으로 숨기기"
+
+msgid "Close and end the conversations"
+msgstr "닫고 대화 종료"
+
+msgid "None"
+msgstr "없음"
+
+msgid "Simple"
+msgstr "심플"
+
+msgid "Simple, two notes"
+msgstr "심플, 두 번"
+
+msgid "Chord"
+msgstr "화음"
+
+msgid "Bell"
+msgstr "종"
+
+msgid "Drop"
+msgstr "물방울"
+
+msgid "Call"
+msgstr "호출"
+
+msgid "Claude Code default"
+msgstr "Claude Code 기본값"
+
+msgid "Appearance"
+msgstr "모양"
+
+msgid "Changes show up right away."
+msgstr "변경 사항이 바로 적용됩니다."
+
+msgid "Theme"
+msgstr "테마"
+
+msgid "Dark ball"
+msgstr "어두운 공"
+
+msgid "When off, the center is light"
+msgstr "끄면 가운데가 밝아집니다"
+
+msgid "AI symbol in the middle"
+msgstr "가운데에 AI 기호 표시"
+
+msgid "Shown while it thinks or when the answer is ready"
+msgstr "생각하는 동안이나 답변이 준비되었을 때 표시됩니다"
+
+msgid "Size on the desktop"
+msgstr "바탕 화면에서의 크기"
+
+msgid "Size in the top bar"
+msgstr "상단 바에서의 크기"
+
+msgid "Background opacity (%)"
+msgstr "배경 불투명도 (%)"
+
+msgid "Rounded corners"
+msgstr "둥근 모서리"
+
+msgid "Font"
+msgstr "글꼴"
+
+msgid "Connection"
+msgstr "연결"
+
+msgid "AIs on this computer"
+msgstr "이 컴퓨터의 AI"
+
+msgid "They appear under the + button of the conversation. To sign in, open the AI there."
+msgstr "대화의 + 버튼에 표시됩니다. 로그인하려면 거기에서 AI를 여세요."
+
+msgid "Check again"
+msgstr "다시 확인"
+
+msgid "Add another AI"
+msgstr "다른 AI 추가"
+
+msgid "Works with any AI that opens in a terminal. The command is what you would type there."
+msgstr "터미널에서 열리는 모든 AI를 쓸 수 있습니다. 터미널에 입력할 명령을 적으세요."
+
+msgid "Name"
+msgstr "이름"
+
+msgid "Command"
+msgstr "명령"
+
+msgid "Add"
+msgstr "추가"
+
+msgid "Main AI"
+msgstr "기본 AI"
+
+msgid "Command not found: %s"
+msgstr "명령을 찾을 수 없음: %s"
+
+msgid "Remove from the list"
+msgstr "목록에서 제거"
+
+msgid "Others you can install"
+msgstr "설치할 수 있는 다른 AI"
+
+msgid "Once installed, they appear here on their own"
+msgstr "설치하면 여기에 자동으로 표시됩니다"
+
+msgid "How to install"
+msgstr "설치 방법"
+
+msgid "When opening"
+msgstr "열 때"
+
+msgid "Applies to the next tabs."
+msgstr "다음 탭부터 적용됩니다."
+
+msgid "Claude model"
+msgstr "Claude 모델"
+
+msgid "Continue the last Claude conversation"
+msgstr "Claude의 마지막 대화 계속하기"
+
+msgid "Resumes the most recent conversation in the folder, even one from another terminal"
+msgstr "다른 터미널에서 한 대화라도 폴더의 가장 최근 대화를 이어갑니다"
+
+msgid "Working folder"
+msgstr "작업 폴더"
+
+msgid "Home folder"
+msgstr "홈 폴더"
+
+msgid "Installed"
+msgstr "설치됨"
+
+msgid "Checking…"
+msgstr "확인 중…"
+
+msgid "Account connected"
+msgstr "계정 연결됨"
+
+msgid "Installed, no account connected"
+msgstr "설치됨, 연결된 계정 없음"
+
+msgid "Behavior"
+msgstr "동작"
+
+msgid "Top bar"
+msgstr "상단 바"
+
+msgid "Use only the top bar"
+msgstr "상단 바만 사용"
+
+msgid "The ball never appears on the desktop and the conversation opens attached to the bar"
+msgstr "공이 바탕 화면에 나타나지 않고 대화가 바에 붙어서 열립니다"
+
+msgid "Ball in the top bar"
+msgstr "상단 바의 공"
+
+msgid "When off, the one on the desktop is always shown"
+msgstr "끄면 바탕 화면의 공이 항상 표시됩니다"
+
+msgid "When you click it"
+msgstr "클릭할 때"
+
+msgid "Open the conversation"
+msgstr "대화 열기"
+
+msgid "Conversation speed"
+msgstr "대화 속도"
+
+msgid "When hiding"
+msgstr "숨길 때"
+
+msgid "Slow"
+msgstr "느리게"
+
+msgid "Instant"
+msgstr "즉시"
+
+msgid "Sounds"
+msgstr "소리"
+
+msgid "When you change the volume or the sound, it plays for you to hear."
+msgstr "음량이나 소리를 바꾸면 들어볼 수 있게 재생됩니다."
+
+msgid "Play sounds"
+msgstr "소리로 알림"
+
+msgid "Volume"
+msgstr "음량"
+
+msgid "Low"
+msgstr "작게"
+
+msgid "High"
+msgstr "크게"
+
+msgid "When the answer arrives"
+msgstr "답변이 도착했을 때"
+
+msgid "When the AI asks for permission"
+msgstr "AI가 권한을 요청할 때"
+
+msgid "Only while the conversation is hidden"
+msgstr "대화가 숨겨져 있을 때만"
+
+msgid "When off, it also plays while it is open"
+msgstr "끄면 열려 있을 때도 소리가 납니다"
+
+msgid "Desktop and conversation"
+msgstr "바탕 화면과 대화"
+
+msgid "Start with the ball on the desktop"
+msgstr "시작할 때 바탕 화면에 공 표시"
+
+msgid "When off, only the one in the bar appears at login"
+msgstr "끄면 로그인할 때 바의 공만 나타납니다"
+
+msgid "Ball always on top"
+msgstr "공을 항상 위에 표시"
+
+msgid "When off, it stays on the desktop, behind the windows"
+msgstr "끄면 창 뒤의 바탕 화면에 머뭅니다"
+
+msgid "Detached conversation"
+msgstr "대화 분리"
+
+msgid "When off, it always opens next to the ball and follows it"
+msgstr "끄면 항상 공 옆에서 열리고 함께 움직입니다"
+
+msgid "Open the conversation at login"
+msgstr "로그인할 때 대화 열기"
+
+msgid "When off, it opens on the first click on the ball"
+msgstr "끄면 공을 처음 클릭할 때 열립니다"
+
+msgid "Shortcut"
+msgstr "단축키"
+
+msgid "Opens or hides the conversation"
+msgstr "대화를 열거나 숨깁니다"
+
+msgid "Move the ball back to the corner of the screen"
+msgstr "공을 화면 구석으로 되돌리기"
+
+msgid "New shortcut"
+msgstr "새 단축키"
+
+msgid "Press the keys, for example Super+C. Esc cancels."
+msgstr "키를 누르세요. 예: Super+C. Esc를 누르면 취소됩니다."
+
+msgid "Graphite"
+msgstr "흑연"
+
+msgid "Midnight"
+msgstr "한밤"
+
+msgid "Purple and pink"
+msgstr "보라와 분홍"
+
+msgid "Forest"
+msgstr "숲"
+
+msgid "Black"
+msgstr "검정"
+
+msgid "Claude Code and other AIs on your desktop"
+msgstr "바탕 화면에서 쓰는 Claude Code와 다른 AI"

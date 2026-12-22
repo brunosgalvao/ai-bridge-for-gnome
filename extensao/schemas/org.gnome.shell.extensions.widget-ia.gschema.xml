@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.widget-ia" path="/org/gnome/shell/extensions/widget-ia/">
+    <key name="posicao" type="(iiii)">
+      <default>(-1, -1, 600, 760)</default>
+      <summary>x, y, largura, altura (x = -1: ao lado da bolinha)</summary>
+    </key>
+    <key name="atalho" type="as">
+      <default><![CDATA[['<Super>c']]]></default>
+      <summary>Atalho para abrir ou esconder a conversa</summary>
+    </key>
+    <key name="tema" type="s">
+      <default>'grafite'</default>
+    </key>
+    <key name="opacidade" type="i">
+      <range min="30" max="100"/>
+      <default>90</default>
+    </key>
+    <key name="cantos" type="i">
+      <range min="0" max="40"/>
+      <default>20</default>
+    </key>
+    <key name="fonte" type="s">
+      <default>'Monospace 10.5'</default>
+    </key>
+    <key name="ia-inicial" type="s">
+      <default>'claude'</default>
+    </key>
+    <key name="modelo-claude" type="s">
+      <default>''</default>
+    </key>
+    <key name="continuar-conversa" type="b">
+      <default>false</default>
+    </key>
+    <key name="pasta" type="s">
+      <default>''</default>
+    </key>
+    <key name="abrir-com-sistema" type="b">
+      <default>false</default>
+    </key>
+    <key name="icone-na-barra" type="b">
+      <default>true</default>
+    </key>
+    <key name="posicao-bolinha" type="(ii)">
+      <default>(-1, -1)</default>
+    </key>
+    <key name="tamanho-bolinha" type="i">
+      <range min="24" max="120"/>
+      <default>48</default>
+    </key>
+    <key name="bolinha-sempre-visivel" type="b">
+      <default>false</default>
+    </key>
+    <key name="bolinha-escura" type="b">
+      <default>false</default>
+    </key>
+    <key name="conversa-solta" type="b">
+      <default>false</default>
+    </key>
+    <key name="bolinha-no-inicio" type="b">
+      <default>false</default>
+    </key>
+    <key name="clique-na-barra" type="s">
+      <choices><choice value="bolinha"/><choice value="conversa"/></choices>
+      <default>'bolinha'</default>
+    </key>
+    <key name="so-na-barra" type="b">
+      <default>true</default>
+    </key>
+    <key name="velocidade-abrir" type="i">
+      <range min="1" max="10"/>
+      <default>7</default>
+    </key>
+    <key name="velocidade-esconder" type="i">
+      <range min="1" max="10"/>
+      <default>8</default>
+    </key>
+    <key name="ias-extras" type="a(ss)">
+      <default>[]</default>
+      <summary>IAs adicionadas pela pessoa: nome e comando</summary>
+    </key>
+    <key name="simbolo-da-ia" type="b">
+      <default>true</default>
+    </key>
+    <key name="tamanho-barra" type="i">
+      <range min="16" max="26"/>
+      <default>24</default>
+    </key>
+    <key name="sons" type="b">
+      <default>true</default>
+    </key>
+    <key name="som-volume" type="i">
+      <range min="5" max="100"/>
+      <default>13</default>
+    </key>
+    <key name="som-pronto" type="s">
+      <default>'duplo'</default>
+    </key>
+    <key name="som-esperando" type="s">
+      <default>'duplo'</default>
+    </key>
+    <key name="som-so-fechada" type="b">
+      <default>true</default>
+    </key>
+  </schema>
+</schemalist>

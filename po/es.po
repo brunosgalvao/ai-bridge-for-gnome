@@ -1,0 +1,304 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Bridge for GNOME\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Open or hide the conversation"
+msgstr "Abrir u ocultar la conversación"
+
+msgid "Show or put away the ball"
+msgstr "Mostrar o guardar la bolita"
+
+msgid "Settings"
+msgstr "Configuración"
+
+msgid "Claude: continue the last conversation"
+msgstr "Claude: continuar la última conversación"
+
+msgid "Could not open: %s"
+msgstr "No se pudo abrir: %s"
+
+msgid "Conversation ended."
+msgstr "Conversación finalizada."
+
+msgid "Press Enter to open it again."
+msgstr "Pulsa Intro para abrirla de nuevo."
+
+msgid "Open in a new tab"
+msgstr "Abrir en una pestaña nueva"
+
+msgid "New tab"
+msgstr "Pestaña nueva"
+
+msgid "Hide into the ball"
+msgstr "Ocultar en la bolita"
+
+msgid "Close and end the conversations"
+msgstr "Cerrar y finalizar las conversaciones"
+
+msgid "None"
+msgstr "Ninguno"
+
+msgid "Simple"
+msgstr "Simple"
+
+msgid "Simple, two notes"
+msgstr "Simple, dos toques"
+
+msgid "Chord"
+msgstr "Acorde"
+
+msgid "Bell"
+msgstr "Campana"
+
+msgid "Drop"
+msgstr "Gota"
+
+msgid "Call"
+msgstr "Llamada"
+
+msgid "Claude Code default"
+msgstr "Predeterminado de Claude Code"
+
+msgid "Appearance"
+msgstr "Apariencia"
+
+msgid "Changes show up right away."
+msgstr "Los cambios se ven al instante."
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Dark ball"
+msgstr "Bolita oscura"
+
+msgid "When off, the center is light"
+msgstr "Desactivado, el centro es claro"
+
+msgid "AI symbol in the middle"
+msgstr "Símbolo de la IA en el centro"
+
+msgid "Shown while it thinks or when the answer is ready"
+msgstr "Aparece mientras piensa o cuando la respuesta está lista"
+
+msgid "Size on the desktop"
+msgstr "Tamaño en el escritorio"
+
+msgid "Size in the top bar"
+msgstr "Tamaño en la barra superior"
+
+msgid "Background opacity (%)"
+msgstr "Opacidad del fondo (%)"
+
+msgid "Rounded corners"
+msgstr "Esquinas redondeadas"
+
+msgid "Font"
+msgstr "Tipo de letra"
+
+msgid "Connection"
+msgstr "Conexión"
+
+msgid "AIs on this computer"
+msgstr "IA en este equipo"
+
+msgid "They appear under the + button of the conversation. To sign in, open the AI there."
+msgstr "Aparecen en el botón + de la conversación. Para iniciar sesión, abre la IA desde ahí."
+
+msgid "Check again"
+msgstr "Comprobar de nuevo"
+
+msgid "Add another AI"
+msgstr "Añadir otra IA"
+
+msgid "Works with any AI that opens in a terminal. The command is what you would type there."
+msgstr "Sirve para cualquier IA que se abra en la terminal. El comando es el que escribirías ahí."
+
+msgid "Name"
+msgstr "Nombre"
+
+msgid "Command"
+msgstr "Comando"
+
+msgid "Add"
+msgstr "Añadir"
+
+msgid "Main AI"
+msgstr "IA principal"
+
+msgid "Command not found: %s"
+msgstr "Comando no encontrado: %s"
+
+msgid "Remove from the list"
+msgstr "Quitar de la lista"
+
+msgid "Others you can install"
+msgstr "Otras que puedes instalar"
+
+msgid "Once installed, they appear here on their own"
+msgstr "Una vez instaladas, aparecen aquí solas"
+
+msgid "How to install"
+msgstr "Cómo instalar"
+
+msgid "When opening"
+msgstr "Al abrir"
+
+msgid "Applies to the next tabs."
+msgstr "Se aplica a las próximas pestañas."
+
+msgid "Claude model"
+msgstr "Modelo de Claude"
+
+msgid "Continue the last Claude conversation"
+msgstr "Continuar la última conversación de Claude"
+
+msgid "Resumes the most recent conversation in the folder, even one from another terminal"
+msgstr "Retoma la conversación más reciente de la carpeta, aunque sea de otra terminal"
+
+msgid "Working folder"
+msgstr "Carpeta de trabajo"
+
+msgid "Home folder"
+msgstr "Carpeta personal"
+
+msgid "Installed"
+msgstr "Instalado"
+
+msgid "Checking…"
+msgstr "Comprobando…"
+
+msgid "Account connected"
+msgstr "Cuenta conectada"
+
+msgid "Installed, no account connected"
+msgstr "Instalado, sin cuenta conectada"
+
+msgid "Behavior"
+msgstr "Uso"
+
+msgid "Top bar"
+msgstr "Barra superior"
+
+msgid "Use only the top bar"
+msgstr "Usar solo la barra superior"
+
+msgid "The ball never appears on the desktop and the conversation opens attached to the bar"
+msgstr "La bolita nunca aparece en el escritorio y la conversación se abre unida a la barra"
+
+msgid "Ball in the top bar"
+msgstr "Bolita en la barra superior"
+
+msgid "When off, the one on the desktop is always shown"
+msgstr "Desactivado, la del escritorio siempre está visible"
+
+msgid "When you click it"
+msgstr "Al hacer clic en ella"
+
+msgid "Open the conversation"
+msgstr "Abrir la conversación"
+
+msgid "Conversation speed"
+msgstr "Velocidad de la conversación"
+
+msgid "When hiding"
+msgstr "Al ocultar"
+
+msgid "Slow"
+msgstr "Lento"
+
+msgid "Instant"
+msgstr "Al instante"
+
+msgid "Sounds"
+msgstr "Sonidos"
+
+msgid "When you change the volume or the sound, it plays for you to hear."
+msgstr "Al cambiar el volumen o el sonido, se reproduce para que lo oigas."
+
+msgid "Play sounds"
+msgstr "Avisar con sonido"
+
+msgid "Volume"
+msgstr "Volumen"
+
+msgid "Low"
+msgstr "Bajo"
+
+msgid "High"
+msgstr "Alto"
+
+msgid "When the answer arrives"
+msgstr "Cuando llega la respuesta"
+
+msgid "When the AI asks for permission"
+msgstr "Cuando la IA pide permiso"
+
+msgid "Only while the conversation is hidden"
+msgstr "Solo con la conversación oculta"
+
+msgid "When off, it also plays while it is open"
+msgstr "Desactivado, también suena con ella abierta"
+
+msgid "Desktop and conversation"
+msgstr "Escritorio y conversación"
+
+msgid "Start with the ball on the desktop"
+msgstr "Empezar con la bolita en el escritorio"
+
+msgid "When off, only the one in the bar appears at login"
+msgstr "Desactivado, al iniciar sesión solo aparece la de la barra"
+
+msgid "Ball always on top"
+msgstr "Bolita siempre encima"
+
+msgid "When off, it stays on the desktop, behind the windows"
+msgstr "Desactivado, se queda en el escritorio, detrás de las ventanas"
+
+msgid "Detached conversation"
+msgstr "Conversación suelta"
+
+msgid "When off, it always opens next to the ball and follows it"
+msgstr "Desactivado, siempre se abre junto a la bolita y la acompaña"
+
+msgid "Open the conversation at login"
+msgstr "Abrir la conversación al iniciar sesión"
+
+msgid "When off, it opens on the first click on the ball"
+msgstr "Desactivado, se abre con el primer clic en la bolita"
+
+msgid "Shortcut"
+msgstr "Atajo"
+
+msgid "Opens or hides the conversation"
+msgstr "Abre u oculta la conversación"
+
+msgid "Move the ball back to the corner of the screen"
+msgstr "Devolver la bolita a la esquina de la pantalla"
+
+msgid "New shortcut"
+msgstr "Nuevo atajo"
+
+msgid "Press the keys, for example Super+C. Esc cancels."
+msgstr "Pulsa las teclas, por ejemplo Super+C. Esc cancela."
+
+msgid "Graphite"
+msgstr "Grafito"
+
+msgid "Midnight"
+msgstr "Medianoche"
+
+msgid "Purple and pink"
+msgstr "Morado y rosa"
+
+msgid "Forest"
+msgstr "Bosque"
+
+msgid "Black"
+msgstr "Negro"
+
+msgid "Claude Code and other AIs on your desktop"
+msgstr "Claude Code y otras IA en tu escritorio"

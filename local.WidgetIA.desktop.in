@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Name=AI Bridge for GNOME
+Comment=Claude Code and other AIs on your desktop
+Comment[pt]=Claude Code e outras IAs na área de trabalho
+Comment[es]=Claude Code y otras IA en tu escritorio
+Comment[fr]=Claude Code et d’autres IA sur votre bureau
+Comment[de]=Claude Code und andere KIs auf Ihrem Schreibtisch
+Comment[it]=Claude Code e altre IA sulla tua scrivania
+Comment[ru]=Claude Code и другие ИИ на рабочем столе
+Comment[ja]=デスクトップで Claude Code やほかの AI を使う
+Comment[ko]=바탕 화면에서 쓰는 Claude Code와 다른 AI
+Comment[zh_CN]=桌面上的 Claude Code 和其他 AI
+Comment[hi]=आपके डेस्कटॉप पर Claude Code और अन्य AI
+Comment[ar]=Claude Code وأدوات ذكاء اصطناعي أخرى على سطح مكتبك
+Exec=/usr/bin/python3 "@PASTA@/widget.py"
+Icon=@PASTA@/widget-ia.svg
+Categories=Utility;
+StartupWMClass=local.WidgetIA
+NoDisplay=true

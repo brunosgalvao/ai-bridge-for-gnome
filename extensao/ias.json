@@ -1,0 +1,14 @@
+[
+  {"id": "claude", "nome": "Claude", "comando": ["claude"], "conta": ["auth", "status"], "site": "https://code.claude.com/docs"},
+  {"id": "antigravity", "nome": "Google Antigravity", "comando": ["agy"], "site": "https://antigravity.google/docs/cli"},
+  {"id": "codex", "nome": "Codex (ChatGPT)", "comando": ["codex"], "conta": ["login", "status"], "site": "https://developers.openai.com/codex/cli"},
+  {"id": "opencode", "nome": "OpenCode", "comando": ["opencode"], "site": "https://opencode.ai/docs"},
+  {"id": "copilot", "nome": "GitHub Copilot", "comando": ["copilot"], "site": "https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli"},
+  {"id": "grok", "nome": "Grok", "comando": ["grok"], "site": "https://docs.x.ai/build/overview"},
+  {"id": "qwen", "nome": "Qwen", "comando": ["qwen"], "site": "https://github.com/QwenLM/qwen-code"},
+  {"id": "kimi", "nome": "Kimi", "comando": ["kimi"], "site": "https://github.com/MoonshotAI/kimi-code"},
+  {"id": "vibe", "nome": "Mistral Vibe", "comando": ["vibe"], "site": "https://github.com/mistralai/mistral-vibe"},
+  {"id": "goose", "nome": "Goose", "comando": ["goose", "session"], "site": "https://github.com/aaif-goose/goose"},
+  {"id": "crush", "nome": "Crush", "comando": ["crush"], "site": "https://github.com/charmbracelet/crush"},
+  {"id": "amp", "nome": "Amp", "comando": ["amp"], "site": "https://ampcode.com/manual"}
+]

@@ -1,0 +1,304 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Bridge for GNOME\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Open or hide the conversation"
+msgstr "Открыть или скрыть беседу"
+
+msgid "Show or put away the ball"
+msgstr "Показать или убрать шарик"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Claude: continue the last conversation"
+msgstr "Claude: продолжить последнюю беседу"
+
+msgid "Could not open: %s"
+msgstr "Не удалось открыть: %s"
+
+msgid "Conversation ended."
+msgstr "Беседа завершена."
+
+msgid "Press Enter to open it again."
+msgstr "Нажмите Enter, чтобы открыть снова."
+
+msgid "Open in a new tab"
+msgstr "Открыть в новой вкладке"
+
+msgid "New tab"
+msgstr "Новая вкладка"
+
+msgid "Hide into the ball"
+msgstr "Скрыть в шарик"
+
+msgid "Close and end the conversations"
+msgstr "Закрыть и завершить беседы"
+
+msgid "None"
+msgstr "Нет"
+
+msgid "Simple"
+msgstr "Простой"
+
+msgid "Simple, two notes"
+msgstr "Простой, два сигнала"
+
+msgid "Chord"
+msgstr "Аккорд"
+
+msgid "Bell"
+msgstr "Колокольчик"
+
+msgid "Drop"
+msgstr "Капля"
+
+msgid "Call"
+msgstr "Вызов"
+
+msgid "Claude Code default"
+msgstr "По умолчанию в Claude Code"
+
+msgid "Appearance"
+msgstr "Внешний вид"
+
+msgid "Changes show up right away."
+msgstr "Изменения видны сразу."
+
+msgid "Theme"
+msgstr "Тема"
+
+msgid "Dark ball"
+msgstr "Тёмный шарик"
+
+msgid "When off, the center is light"
+msgstr "Если выключено, середина светлая"
+
+msgid "AI symbol in the middle"
+msgstr "Символ ИИ в центре"
+
+msgid "Shown while it thinks or when the answer is ready"
+msgstr "Виден, пока ИИ думает или когда ответ готов"
+
+msgid "Size on the desktop"
+msgstr "Размер на рабочем столе"
+
+msgid "Size in the top bar"
+msgstr "Размер на верхней панели"
+
+msgid "Background opacity (%)"
+msgstr "Непрозрачность фона (%)"
+
+msgid "Rounded corners"
+msgstr "Скруглённые углы"
+
+msgid "Font"
+msgstr "Шрифт"
+
+msgid "Connection"
+msgstr "Подключение"
+
+msgid "AIs on this computer"
+msgstr "ИИ на этом компьютере"
+
+msgid "They appear under the + button of the conversation. To sign in, open the AI there."
+msgstr "Они появляются под кнопкой + в беседе. Чтобы войти в аккаунт, откройте ИИ оттуда."
+
+msgid "Check again"
+msgstr "Проверить снова"
+
+msgid "Add another AI"
+msgstr "Добавить другой ИИ"
+
+msgid "Works with any AI that opens in a terminal. The command is what you would type there."
+msgstr "Подходит любой ИИ, который запускается в терминале. Команда — та, что вы ввели бы там."
+
+msgid "Name"
+msgstr "Название"
+
+msgid "Command"
+msgstr "Команда"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "Main AI"
+msgstr "Основной ИИ"
+
+msgid "Command not found: %s"
+msgstr "Команда не найдена: %s"
+
+msgid "Remove from the list"
+msgstr "Убрать из списка"
+
+msgid "Others you can install"
+msgstr "Другие, которые можно установить"
+
+msgid "Once installed, they appear here on their own"
+msgstr "После установки они появятся здесь сами"
+
+msgid "How to install"
+msgstr "Как установить"
+
+msgid "When opening"
+msgstr "При открытии"
+
+msgid "Applies to the next tabs."
+msgstr "Действует для следующих вкладок."
+
+msgid "Claude model"
+msgstr "Модель Claude"
+
+msgid "Continue the last Claude conversation"
+msgstr "Продолжать последнюю беседу Claude"
+
+msgid "Resumes the most recent conversation in the folder, even one from another terminal"
+msgstr "Возобновляет самую недавнюю беседу в папке, даже из другого терминала"
+
+msgid "Working folder"
+msgstr "Рабочая папка"
+
+msgid "Home folder"
+msgstr "Домашняя папка"
+
+msgid "Installed"
+msgstr "Установлено"
+
+msgid "Checking…"
+msgstr "Проверка…"
+
+msgid "Account connected"
+msgstr "Аккаунт подключён"
+
+msgid "Installed, no account connected"
+msgstr "Установлено, аккаунт не подключён"
+
+msgid "Behavior"
+msgstr "Поведение"
+
+msgid "Top bar"
+msgstr "Верхняя панель"
+
+msgid "Use only the top bar"
+msgstr "Использовать только верхнюю панель"
+
+msgid "The ball never appears on the desktop and the conversation opens attached to the bar"
+msgstr "Шарик не появляется на рабочем столе, а беседа открывается у панели"
+
+msgid "Ball in the top bar"
+msgstr "Шарик на верхней панели"
+
+msgid "When off, the one on the desktop is always shown"
+msgstr "Если выключено, шарик на рабочем столе виден всегда"
+
+msgid "When you click it"
+msgstr "При нажатии на него"
+
+msgid "Open the conversation"
+msgstr "Открыть беседу"
+
+msgid "Conversation speed"
+msgstr "Скорость беседы"
+
+msgid "When hiding"
+msgstr "При скрытии"
+
+msgid "Slow"
+msgstr "Медленно"
+
+msgid "Instant"
+msgstr "Мгновенно"
+
+msgid "Sounds"
+msgstr "Звуки"
+
+msgid "When you change the volume or the sound, it plays for you to hear."
+msgstr "При смене громкости или звука он проигрывается, чтобы вы услышали."
+
+msgid "Play sounds"
+msgstr "Оповещать звуком"
+
+msgid "Volume"
+msgstr "Громкость"
+
+msgid "Low"
+msgstr "Тихо"
+
+msgid "High"
+msgstr "Громко"
+
+msgid "When the answer arrives"
+msgstr "Когда пришёл ответ"
+
+msgid "When the AI asks for permission"
+msgstr "Когда ИИ просит разрешение"
+
+msgid "Only while the conversation is hidden"
+msgstr "Только когда беседа скрыта"
+
+msgid "When off, it also plays while it is open"
+msgstr "Если выключено, звучит и при открытой беседе"
+
+msgid "Desktop and conversation"
+msgstr "Рабочий стол и беседа"
+
+msgid "Start with the ball on the desktop"
+msgstr "Начинать с шариком на рабочем столе"
+
+msgid "When off, only the one in the bar appears at login"
+msgstr "Если выключено, при входе появляется только шарик на панели"
+
+msgid "Ball always on top"
+msgstr "Шарик всегда поверх окон"
+
+msgid "When off, it stays on the desktop, behind the windows"
+msgstr "Если выключено, он остаётся на рабочем столе, за окнами"
+
+msgid "Detached conversation"
+msgstr "Отдельная беседа"
+
+msgid "When off, it always opens next to the ball and follows it"
+msgstr "Если выключено, она всегда открывается рядом с шариком и следует за ним"
+
+msgid "Open the conversation at login"
+msgstr "Открывать беседу при входе в систему"
+
+msgid "When off, it opens on the first click on the ball"
+msgstr "Если выключено, она открывается при первом нажатии на шарик"
+
+msgid "Shortcut"
+msgstr "Сочетание клавиш"
+
+msgid "Opens or hides the conversation"
+msgstr "Открывает или скрывает беседу"
+
+msgid "Move the ball back to the corner of the screen"
+msgstr "Вернуть шарик в угол экрана"
+
+msgid "New shortcut"
+msgstr "Новое сочетание клавиш"
+
+msgid "Press the keys, for example Super+C. Esc cancels."
+msgstr "Нажмите клавиши, например Super+C. Esc — отмена."
+
+msgid "Graphite"
+msgstr "Графит"
+
+msgid "Midnight"
+msgstr "Полночь"
+
+msgid "Purple and pink"
+msgstr "Фиолетовый и розовый"
+
+msgid "Forest"
+msgstr "Лес"
+
+msgid "Black"
+msgstr "Чёрный"
+
+msgid "Claude Code and other AIs on your desktop"
+msgstr "Claude Code и другие ИИ на рабочем столе"

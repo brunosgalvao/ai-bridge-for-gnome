@@ -1,0 +1,304 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Bridge for GNOME\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Open or hide the conversation"
+msgstr "打开或隐藏对话"
+
+msgid "Show or put away the ball"
+msgstr "显示或收起小球"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Claude: continue the last conversation"
+msgstr "Claude:继续上次对话"
+
+msgid "Could not open: %s"
+msgstr "无法打开:%s"
+
+msgid "Conversation ended."
+msgstr "对话已结束。"
+
+msgid "Press Enter to open it again."
+msgstr "按回车键重新打开。"
+
+msgid "Open in a new tab"
+msgstr "在新标签页中打开"
+
+msgid "New tab"
+msgstr "新标签页"
+
+msgid "Hide into the ball"
+msgstr "隐藏到小球"
+
+msgid "Close and end the conversations"
+msgstr "关闭并结束对话"
+
+msgid "None"
+msgstr "无"
+
+msgid "Simple"
+msgstr "简洁"
+
+msgid "Simple, two notes"
+msgstr "简洁,两声"
+
+msgid "Chord"
+msgstr "和弦"
+
+msgid "Bell"
+msgstr "铃声"
+
+msgid "Drop"
+msgstr "水滴"
+
+msgid "Call"
+msgstr "呼叫"
+
+msgid "Claude Code default"
+msgstr "Claude Code 默认"
+
+msgid "Appearance"
+msgstr "外观"
+
+msgid "Changes show up right away."
+msgstr "更改会立即生效。"
+
+msgid "Theme"
+msgstr "主题"
+
+msgid "Dark ball"
+msgstr "深色小球"
+
+msgid "When off, the center is light"
+msgstr "关闭时,中间为浅色"
+
+msgid "AI symbol in the middle"
+msgstr "中间显示 AI 图标"
+
+msgid "Shown while it thinks or when the answer is ready"
+msgstr "在 AI 思考时或回答就绪时显示"
+
+msgid "Size on the desktop"
+msgstr "桌面上的大小"
+
+msgid "Size in the top bar"
+msgstr "顶栏中的大小"
+
+msgid "Background opacity (%)"
+msgstr "背景不透明度 (%)"
+
+msgid "Rounded corners"
+msgstr "圆角"
+
+msgid "Font"
+msgstr "字体"
+
+msgid "Connection"
+msgstr "连接"
+
+msgid "AIs on this computer"
+msgstr "此电脑上的 AI"
+
+msgid "They appear under the + button of the conversation. To sign in, open the AI there."
+msgstr "它们显示在对话的 + 按钮中。要登录账号,请从那里打开 AI。"
+
+msgid "Check again"
+msgstr "重新检查"
+
+msgid "Add another AI"
+msgstr "添加其他 AI"
+
+msgid "Works with any AI that opens in a terminal. The command is what you would type there."
+msgstr "适用于任何可在终端中打开的 AI。命令就是您在终端中输入的内容。"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Command"
+msgstr "命令"
+
+msgid "Add"
+msgstr "添加"
+
+msgid "Main AI"
+msgstr "主要 AI"
+
+msgid "Command not found: %s"
+msgstr "找不到命令:%s"
+
+msgid "Remove from the list"
+msgstr "从列表中移除"
+
+msgid "Others you can install"
+msgstr "您可以安装的其他 AI"
+
+msgid "Once installed, they appear here on their own"
+msgstr "安装后会自动显示在这里"
+
+msgid "How to install"
+msgstr "如何安装"
+
+msgid "When opening"
+msgstr "打开时"
+
+msgid "Applies to the next tabs."
+msgstr "对之后的标签页生效。"
+
+msgid "Claude model"
+msgstr "Claude 模型"
+
+msgid "Continue the last Claude conversation"
+msgstr "继续 Claude 的上次对话"
+
+msgid "Resumes the most recent conversation in the folder, even one from another terminal"
+msgstr "恢复该文件夹中最近的对话,包括在其他终端中进行的对话"
+
+msgid "Working folder"
+msgstr "工作文件夹"
+
+msgid "Home folder"
+msgstr "主文件夹"
+
+msgid "Installed"
+msgstr "已安装"
+
+msgid "Checking…"
+msgstr "正在检查…"
+
+msgid "Account connected"
+msgstr "账号已连接"
+
+msgid "Installed, no account connected"
+msgstr "已安装,未连接账号"
+
+msgid "Behavior"
+msgstr "行为"
+
+msgid "Top bar"
+msgstr "顶栏"
+
+msgid "Use only the top bar"
+msgstr "仅使用顶栏"
+
+msgid "The ball never appears on the desktop and the conversation opens attached to the bar"
+msgstr "小球不会出现在桌面上,对话会贴着顶栏打开"
+
+msgid "Ball in the top bar"
+msgstr "顶栏中的小球"
+
+msgid "When off, the one on the desktop is always shown"
+msgstr "关闭时,桌面上的小球始终显示"
+
+msgid "When you click it"
+msgstr "点击时"
+
+msgid "Open the conversation"
+msgstr "打开对话"
+
+msgid "Conversation speed"
+msgstr "对话速度"
+
+msgid "When hiding"
+msgstr "隐藏时"
+
+msgid "Slow"
+msgstr "慢"
+
+msgid "Instant"
+msgstr "立即"
+
+msgid "Sounds"
+msgstr "声音"
+
+msgid "When you change the volume or the sound, it plays for you to hear."
+msgstr "更改音量或声音时,会播放一次供您试听。"
+
+msgid "Play sounds"
+msgstr "用声音提醒"
+
+msgid "Volume"
+msgstr "音量"
+
+msgid "Low"
+msgstr "低"
+
+msgid "High"
+msgstr "高"
+
+msgid "When the answer arrives"
+msgstr "收到回答时"
+
+msgid "When the AI asks for permission"
+msgstr "AI 请求许可时"
+
+msgid "Only while the conversation is hidden"
+msgstr "仅在对话隐藏时"
+
+msgid "When off, it also plays while it is open"
+msgstr "关闭时,对话打开时也会播放"
+
+msgid "Desktop and conversation"
+msgstr "桌面与对话"
+
+msgid "Start with the ball on the desktop"
+msgstr "启动时在桌面上显示小球"
+
+msgid "When off, only the one in the bar appears at login"
+msgstr "关闭时,登录后只显示顶栏中的小球"
+
+msgid "Ball always on top"
+msgstr "小球始终置顶"
+
+msgid "When off, it stays on the desktop, behind the windows"
+msgstr "关闭时,它留在桌面上,位于窗口后面"
+
+msgid "Detached conversation"
+msgstr "独立对话"
+
+msgid "When off, it always opens next to the ball and follows it"
+msgstr "关闭时,对话始终在小球旁打开并跟随它"
+
+msgid "Open the conversation at login"
+msgstr "登录时打开对话"
+
+msgid "When off, it opens on the first click on the ball"
+msgstr "关闭时,首次点击小球时打开"
+
+msgid "Shortcut"
+msgstr "快捷键"
+
+msgid "Opens or hides the conversation"
+msgstr "打开或隐藏对话"
+
+msgid "Move the ball back to the corner of the screen"
+msgstr "将小球移回屏幕角落"
+
+msgid "New shortcut"
+msgstr "新快捷键"
+
+msgid "Press the keys, for example Super+C. Esc cancels."
+msgstr "请按下按键,例如 Super+C。按 Esc 取消。"
+
+msgid "Graphite"
+msgstr "石墨"
+
+msgid "Midnight"
+msgstr "午夜"
+
+msgid "Purple and pink"
+msgstr "紫色与粉色"
+
+msgid "Forest"
+msgstr "森林"
+
+msgid "Black"
+msgstr "黑色"
+
+msgid "Claude Code and other AIs on your desktop"
+msgstr "桌面上的 Claude Code 和其他 AI"

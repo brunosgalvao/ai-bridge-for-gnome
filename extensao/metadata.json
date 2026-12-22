@@ -1,0 +1,11 @@
+{
+  "uuid": "widget-ia@local",
+  "name": "AI Bridge for GNOME",
+  "description": "A small light in the top bar that opens Claude Code, Codex, Antigravity, OpenCode and other terminal AIs, and shows when they are thinking, done, or need you.",
+  "shell-version": [
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.widget-ia",
+  "url": "https://github.com/brunosgalvao/ai-bridge-for-gnome",
+  "gettext-domain": "widget-ia"
+}

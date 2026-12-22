@@ -1,0 +1,304 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Bridge for GNOME\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Open or hide the conversation"
+msgstr "बातचीत खोलें या छिपाएँ"
+
+msgid "Show or put away the ball"
+msgstr "गेंद दिखाएँ या हटाएँ"
+
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+msgid "Claude: continue the last conversation"
+msgstr "Claude: पिछली बातचीत जारी रखें"
+
+msgid "Could not open: %s"
+msgstr "नहीं खुल सका: %s"
+
+msgid "Conversation ended."
+msgstr "बातचीत समाप्त हुई।"
+
+msgid "Press Enter to open it again."
+msgstr "फिर से खोलने के लिए Enter दबाएँ।"
+
+msgid "Open in a new tab"
+msgstr "नए टैब में खोलें"
+
+msgid "New tab"
+msgstr "नया टैब"
+
+msgid "Hide into the ball"
+msgstr "गेंद में छिपाएँ"
+
+msgid "Close and end the conversations"
+msgstr "बंद करें और बातचीत समाप्त करें"
+
+msgid "None"
+msgstr "कोई नहीं"
+
+msgid "Simple"
+msgstr "सरल"
+
+msgid "Simple, two notes"
+msgstr "सरल, दो बार"
+
+msgid "Chord"
+msgstr "कॉर्ड"
+
+msgid "Bell"
+msgstr "घंटी"
+
+msgid "Drop"
+msgstr "बूँद"
+
+msgid "Call"
+msgstr "पुकार"
+
+msgid "Claude Code default"
+msgstr "Claude Code का डिफ़ॉल्ट"
+
+msgid "Appearance"
+msgstr "रूप"
+
+msgid "Changes show up right away."
+msgstr "बदलाव तुरंत दिखते हैं।"
+
+msgid "Theme"
+msgstr "थीम"
+
+msgid "Dark ball"
+msgstr "गहरी गेंद"
+
+msgid "When off, the center is light"
+msgstr "बंद होने पर बीच का भाग हल्का रहता है"
+
+msgid "AI symbol in the middle"
+msgstr "बीच में AI का चिह्न"
+
+msgid "Shown while it thinks or when the answer is ready"
+msgstr "जब AI सोच रहा हो या उत्तर तैयार हो, तब दिखता है"
+
+msgid "Size on the desktop"
+msgstr "डेस्कटॉप पर आकार"
+
+msgid "Size in the top bar"
+msgstr "ऊपरी पट्टी में आकार"
+
+msgid "Background opacity (%)"
+msgstr "पृष्ठभूमि की अपारदर्शिता (%)"
+
+msgid "Rounded corners"
+msgstr "गोल कोने"
+
+msgid "Font"
+msgstr "फ़ॉन्ट"
+
+msgid "Connection"
+msgstr "कनेक्शन"
+
+msgid "AIs on this computer"
+msgstr "इस कंप्यूटर पर मौजूद AI"
+
+msgid "They appear under the + button of the conversation. To sign in, open the AI there."
+msgstr "ये बातचीत के + बटन में दिखते हैं। साइन इन करने के लिए AI को वहीं से खोलें।"
+
+msgid "Check again"
+msgstr "फिर से जाँचें"
+
+msgid "Add another AI"
+msgstr "दूसरा AI जोड़ें"
+
+msgid "Works with any AI that opens in a terminal. The command is what you would type there."
+msgstr "टर्मिनल में खुलने वाले किसी भी AI के लिए। कमांड वही है जो आप वहाँ लिखते।"
+
+msgid "Name"
+msgstr "नाम"
+
+msgid "Command"
+msgstr "कमांड"
+
+msgid "Add"
+msgstr "जोड़ें"
+
+msgid "Main AI"
+msgstr "मुख्य AI"
+
+msgid "Command not found: %s"
+msgstr "कमांड नहीं मिला: %s"
+
+msgid "Remove from the list"
+msgstr "सूची से हटाएँ"
+
+msgid "Others you can install"
+msgstr "अन्य AI जो आप इंस्टॉल कर सकते हैं"
+
+msgid "Once installed, they appear here on their own"
+msgstr "इंस्टॉल होने के बाद ये यहाँ अपने आप दिखेंगे"
+
+msgid "How to install"
+msgstr "कैसे इंस्टॉल करें"
+
+msgid "When opening"
+msgstr "खोलते समय"
+
+msgid "Applies to the next tabs."
+msgstr "अगले टैब से लागू होगा।"
+
+msgid "Claude model"
+msgstr "Claude मॉडल"
+
+msgid "Continue the last Claude conversation"
+msgstr "Claude की पिछली बातचीत जारी रखें"
+
+msgid "Resumes the most recent conversation in the folder, even one from another terminal"
+msgstr "फ़ोल्डर की सबसे हाल की बातचीत फिर शुरू करता है, चाहे वह किसी दूसरे टर्मिनल की हो"
+
+msgid "Working folder"
+msgstr "कार्य फ़ोल्डर"
+
+msgid "Home folder"
+msgstr "होम फ़ोल्डर"
+
+msgid "Installed"
+msgstr "इंस्टॉल है"
+
+msgid "Checking…"
+msgstr "जाँच हो रही है…"
+
+msgid "Account connected"
+msgstr "खाता जुड़ा है"
+
+msgid "Installed, no account connected"
+msgstr "इंस्टॉल है, कोई खाता नहीं जुड़ा"
+
+msgid "Behavior"
+msgstr "व्यवहार"
+
+msgid "Top bar"
+msgstr "ऊपरी पट्टी"
+
+msgid "Use only the top bar"
+msgstr "केवल ऊपरी पट्टी का उपयोग करें"
+
+msgid "The ball never appears on the desktop and the conversation opens attached to the bar"
+msgstr "गेंद डेस्कटॉप पर कभी नहीं दिखती और बातचीत पट्टी से जुड़ी हुई खुलती है"
+
+msgid "Ball in the top bar"
+msgstr "ऊपरी पट्टी में गेंद"
+
+msgid "When off, the one on the desktop is always shown"
+msgstr "बंद होने पर डेस्कटॉप वाली गेंद हमेशा दिखती है"
+
+msgid "When you click it"
+msgstr "उस पर क्लिक करने पर"
+
+msgid "Open the conversation"
+msgstr "बातचीत खोलें"
+
+msgid "Conversation speed"
+msgstr "बातचीत की गति"
+
+msgid "When hiding"
+msgstr "छिपाते समय"
+
+msgid "Slow"
+msgstr "धीमा"
+
+msgid "Instant"
+msgstr "तुरंत"
+
+msgid "Sounds"
+msgstr "ध्वनियाँ"
+
+msgid "When you change the volume or the sound, it plays for you to hear."
+msgstr "आवाज़ का स्तर या ध्वनि बदलने पर वह सुनाने के लिए बजती है।"
+
+msgid "Play sounds"
+msgstr "ध्वनि से सूचित करें"
+
+msgid "Volume"
+msgstr "आवाज़ का स्तर"
+
+msgid "Low"
+msgstr "कम"
+
+msgid "High"
+msgstr "ज़्यादा"
+
+msgid "When the answer arrives"
+msgstr "उत्तर आने पर"
+
+msgid "When the AI asks for permission"
+msgstr "AI के अनुमति माँगने पर"
+
+msgid "Only while the conversation is hidden"
+msgstr "केवल जब बातचीत छिपी हो"
+
+msgid "When off, it also plays while it is open"
+msgstr "बंद होने पर बातचीत खुली होने पर भी बजती है"
+
+msgid "Desktop and conversation"
+msgstr "डेस्कटॉप और बातचीत"
+
+msgid "Start with the ball on the desktop"
+msgstr "शुरू से ही डेस्कटॉप पर गेंद दिखाएँ"
+
+msgid "When off, only the one in the bar appears at login"
+msgstr "बंद होने पर लॉगिन के समय केवल पट्टी वाली गेंद दिखती है"
+
+msgid "Ball always on top"
+msgstr "गेंद हमेशा सबसे ऊपर"
+
+msgid "When off, it stays on the desktop, behind the windows"
+msgstr "बंद होने पर वह डेस्कटॉप पर विंडो के पीछे रहती है"
+
+msgid "Detached conversation"
+msgstr "अलग बातचीत"
+
+msgid "When off, it always opens next to the ball and follows it"
+msgstr "बंद होने पर वह हमेशा गेंद के पास खुलती है और उसके साथ चलती है"
+
+msgid "Open the conversation at login"
+msgstr "लॉगिन पर बातचीत खोलें"
+
+msgid "When off, it opens on the first click on the ball"
+msgstr "बंद होने पर वह गेंद पर पहले क्लिक से खुलती है"
+
+msgid "Shortcut"
+msgstr "शॉर्टकट"
+
+msgid "Opens or hides the conversation"
+msgstr "बातचीत खोलता या छिपाता है"
+
+msgid "Move the ball back to the corner of the screen"
+msgstr "गेंद को स्क्रीन के कोने में वापस लाएँ"
+
+msgid "New shortcut"
+msgstr "नया शॉर्टकट"
+
+msgid "Press the keys, for example Super+C. Esc cancels."
+msgstr "कुंजियाँ दबाएँ, जैसे Super+C। Esc से रद्द होगा।"
+
+msgid "Graphite"
+msgstr "ग्रेफ़ाइट"
+
+msgid "Midnight"
+msgstr "आधी रात"
+
+msgid "Purple and pink"
+msgstr "बैंगनी और गुलाबी"
+
+msgid "Forest"
+msgstr "जंगल"
+
+msgid "Black"
+msgstr "काला"
+
+msgid "Claude Code and other AIs on your desktop"
+msgstr "आपके डेस्कटॉप पर Claude Code और अन्य AI"

@@ -1,0 +1,304 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Bridge for GNOME\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Open or hide the conversation"
+msgstr "会話を開く / 隠す"
+
+msgid "Show or put away the ball"
+msgstr "ボールを表示 / しまう"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Claude: continue the last conversation"
+msgstr "Claude: 前回の会話を続ける"
+
+msgid "Could not open: %s"
+msgstr "開けませんでした: %s"
+
+msgid "Conversation ended."
+msgstr "会話が終了しました。"
+
+msgid "Press Enter to open it again."
+msgstr "Enter キーでもう一度開きます。"
+
+msgid "Open in a new tab"
+msgstr "新しいタブで開く"
+
+msgid "New tab"
+msgstr "新しいタブ"
+
+msgid "Hide into the ball"
+msgstr "ボールに隠す"
+
+msgid "Close and end the conversations"
+msgstr "閉じて会話を終了"
+
+msgid "None"
+msgstr "なし"
+
+msgid "Simple"
+msgstr "シンプル"
+
+msgid "Simple, two notes"
+msgstr "シンプル(2回)"
+
+msgid "Chord"
+msgstr "和音"
+
+msgid "Bell"
+msgstr "ベル"
+
+msgid "Drop"
+msgstr "しずく"
+
+msgid "Call"
+msgstr "呼び出し"
+
+msgid "Claude Code default"
+msgstr "Claude Code の既定"
+
+msgid "Appearance"
+msgstr "外観"
+
+msgid "Changes show up right away."
+msgstr "変更はすぐに反映されます。"
+
+msgid "Theme"
+msgstr "テーマ"
+
+msgid "Dark ball"
+msgstr "暗いボール"
+
+msgid "When off, the center is light"
+msgstr "オフにすると中央が明るくなります"
+
+msgid "AI symbol in the middle"
+msgstr "中央に AI のシンボル"
+
+msgid "Shown while it thinks or when the answer is ready"
+msgstr "考えている間と、回答ができたときに表示されます"
+
+msgid "Size on the desktop"
+msgstr "デスクトップでの大きさ"
+
+msgid "Size in the top bar"
+msgstr "トップバーでの大きさ"
+
+msgid "Background opacity (%)"
+msgstr "背景の不透明度 (%)"
+
+msgid "Rounded corners"
+msgstr "角の丸み"
+
+msgid "Font"
+msgstr "フォント"
+
+msgid "Connection"
+msgstr "接続"
+
+msgid "AIs on this computer"
+msgstr "このコンピューターの AI"
+
+msgid "They appear under the + button of the conversation. To sign in, open the AI there."
+msgstr "会話の + ボタンに表示されます。サインインするには、そこから AI を開いてください。"
+
+msgid "Check again"
+msgstr "再確認"
+
+msgid "Add another AI"
+msgstr "別の AI を追加"
+
+msgid "Works with any AI that opens in a terminal. The command is what you would type there."
+msgstr "端末で起動する AI ならどれでも使えます。端末で入力するコマンドを指定してください。"
+
+msgid "Name"
+msgstr "名前"
+
+msgid "Command"
+msgstr "コマンド"
+
+msgid "Add"
+msgstr "追加"
+
+msgid "Main AI"
+msgstr "メインの AI"
+
+msgid "Command not found: %s"
+msgstr "コマンドが見つかりません: %s"
+
+msgid "Remove from the list"
+msgstr "リストから削除"
+
+msgid "Others you can install"
+msgstr "インストールできるほかの AI"
+
+msgid "Once installed, they appear here on their own"
+msgstr "インストールすると自動的にここに表示されます"
+
+msgid "How to install"
+msgstr "インストール方法"
+
+msgid "When opening"
+msgstr "開くとき"
+
+msgid "Applies to the next tabs."
+msgstr "次に開くタブから適用されます。"
+
+msgid "Claude model"
+msgstr "Claude のモデル"
+
+msgid "Continue the last Claude conversation"
+msgstr "Claude の前回の会話を続ける"
+
+msgid "Resumes the most recent conversation in the folder, even one from another terminal"
+msgstr "フォルダー内の最新の会話を再開します(別の端末での会話も含む)"
+
+msgid "Working folder"
+msgstr "作業フォルダー"
+
+msgid "Home folder"
+msgstr "ホームフォルダー"
+
+msgid "Installed"
+msgstr "インストール済み"
+
+msgid "Checking…"
+msgstr "確認中…"
+
+msgid "Account connected"
+msgstr "アカウント接続済み"
+
+msgid "Installed, no account connected"
+msgstr "インストール済み、アカウント未接続"
+
+msgid "Behavior"
+msgstr "動作"
+
+msgid "Top bar"
+msgstr "トップバー"
+
+msgid "Use only the top bar"
+msgstr "トップバーだけを使う"
+
+msgid "The ball never appears on the desktop and the conversation opens attached to the bar"
+msgstr "ボールはデスクトップに表示されず、会話はバーに付いて開きます"
+
+msgid "Ball in the top bar"
+msgstr "トップバーのボール"
+
+msgid "When off, the one on the desktop is always shown"
+msgstr "オフにすると、デスクトップのボールが常に表示されます"
+
+msgid "When you click it"
+msgstr "クリックしたとき"
+
+msgid "Open the conversation"
+msgstr "会話を開く"
+
+msgid "Conversation speed"
+msgstr "会話の速さ"
+
+msgid "When hiding"
+msgstr "隠すとき"
+
+msgid "Slow"
+msgstr "ゆっくり"
+
+msgid "Instant"
+msgstr "すぐに"
+
+msgid "Sounds"
+msgstr "サウンド"
+
+msgid "When you change the volume or the sound, it plays for you to hear."
+msgstr "音量や音を変えると、確認のために再生されます。"
+
+msgid "Play sounds"
+msgstr "音で知らせる"
+
+msgid "Volume"
+msgstr "音量"
+
+msgid "Low"
+msgstr "小"
+
+msgid "High"
+msgstr "大"
+
+msgid "When the answer arrives"
+msgstr "回答が届いたとき"
+
+msgid "When the AI asks for permission"
+msgstr "AI が許可を求めたとき"
+
+msgid "Only while the conversation is hidden"
+msgstr "会話を隠しているときだけ"
+
+msgid "When off, it also plays while it is open"
+msgstr "オフにすると、開いているときも鳴ります"
+
+msgid "Desktop and conversation"
+msgstr "デスクトップと会話"
+
+msgid "Start with the ball on the desktop"
+msgstr "最初からデスクトップにボールを表示"
+
+msgid "When off, only the one in the bar appears at login"
+msgstr "オフにすると、ログイン時はバーのボールだけが表示されます"
+
+msgid "Ball always on top"
+msgstr "ボールを常に手前に表示"
+
+msgid "When off, it stays on the desktop, behind the windows"
+msgstr "オフにすると、ウィンドウの後ろのデスクトップに置かれます"
+
+msgid "Detached conversation"
+msgstr "会話を切り離す"
+
+msgid "When off, it always opens next to the ball and follows it"
+msgstr "オフにすると、常にボールの横に開き、一緒に動きます"
+
+msgid "Open the conversation at login"
+msgstr "ログイン時に会話を開く"
+
+msgid "When off, it opens on the first click on the ball"
+msgstr "オフにすると、ボールを最初にクリックしたときに開きます"
+
+msgid "Shortcut"
+msgstr "ショートカット"
+
+msgid "Opens or hides the conversation"
+msgstr "会話を開く、または隠します"
+
+msgid "Move the ball back to the corner of the screen"
+msgstr "ボールを画面の隅に戻す"
+
+msgid "New shortcut"
+msgstr "新しいショートカット"
+
+msgid "Press the keys, for example Super+C. Esc cancels."
+msgstr "キーを押してください(例: Super+C)。Esc でキャンセルします。"
+
+msgid "Graphite"
+msgstr "グラファイト"
+
+msgid "Midnight"
+msgstr "ミッドナイト"
+
+msgid "Purple and pink"
+msgstr "紫とピンク"
+
+msgid "Forest"
+msgstr "フォレスト"
+
+msgid "Black"
+msgstr "黒"
+
+msgid "Claude Code and other AIs on your desktop"
+msgstr "デスクトップで Claude Code やほかの AI を使う"
