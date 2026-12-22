@@ -16,6 +16,9 @@ gi.require_version("Adw", "1")
 gi.require_version("Vte", "3.91")
 from gi.repository import Adw, Gdk, Gio, GLib, Gtk, Pango, Vte  # noqa: E402
 
+if "--conferir" in sys.argv:  # a extensão só quer saber se os componentes existem
+    sys.exit()
+
 APP_ID = "local.WidgetIA"
 AQUI = Path(__file__).resolve().parent
 CASA = str(Path.home())
@@ -441,7 +444,7 @@ class Janela(Adw.ApplicationWindow):
             if any(a.estado == estado and antes.get(a.recado.name, estado) != estado for a in abas):
                 som = AQUI / "sons" / f"{self.ajustes.get_string(chave)}.wav"
                 longe = not self.get_visible() or not self.ajustes.get_boolean("som-so-fechada")
-                if self.ajustes.get_boolean("sons") and longe and som.exists():
+                if self.ajustes.get_boolean("sons") and longe and som.exists() and shutil.which("pw-play"):
                     # Canal próprio: o dos sons do sistema pode estar mudo.
                     volume = self.ajustes.get_int("som-volume") / 100
                     Gio.Subprocess.new(["pw-play", "--media-role=AIBridge", f"--volume={volume}", str(som)],

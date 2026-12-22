@@ -302,3 +302,12 @@ msgstr "黒"
 
 msgid "Claude Code and other AIs on your desktop"
 msgstr "デスクトップで Claude Code やほかの AI を使う"
+
+msgid "A component is missing to open the conversation"
+msgstr "会話を開くためのコンポーネントが足りません"
+
+msgid "On Fedora, run this in the terminal: %s"
+msgstr "Fedora では、端末で次を実行してください: %s"
+
+msgid "Copy command"
+msgstr "コマンドをコピー"

@@ -302,3 +302,12 @@ msgstr "Negro"
 
 msgid "Claude Code and other AIs on your desktop"
 msgstr "Claude Code y otras IA en tu escritorio"
+
+msgid "A component is missing to open the conversation"
+msgstr "Falta un componente para abrir la conversación"
+
+msgid "On Fedora, run this in the terminal: %s"
+msgstr "En Fedora, ejecuta esto en la terminal: %s"
+
+msgid "Copy command"
+msgstr "Copiar comando"

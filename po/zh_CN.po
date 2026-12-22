@@ -302,3 +302,12 @@ msgstr "黑色"
 
 msgid "Claude Code and other AIs on your desktop"
 msgstr "桌面上的 Claude Code 和其他 AI"
+
+msgid "A component is missing to open the conversation"
+msgstr "缺少打开对话所需的组件"
+
+msgid "On Fedora, run this in the terminal: %s"
+msgstr "在 Fedora 上,请在终端中运行:%s"
+
+msgid "Copy command"
+msgstr "复制命令"

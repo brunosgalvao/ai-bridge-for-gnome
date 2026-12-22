@@ -302,3 +302,12 @@ msgstr "검정"
 
 msgid "Claude Code and other AIs on your desktop"
 msgstr "바탕 화면에서 쓰는 Claude Code와 다른 AI"
+
+msgid "A component is missing to open the conversation"
+msgstr "대화를 여는 데 필요한 구성 요소가 없습니다"
+
+msgid "On Fedora, run this in the terminal: %s"
+msgstr "Fedora에서는 터미널에서 다음을 실행하세요: %s"
+
+msgid "Copy command"
+msgstr "명령 복사"

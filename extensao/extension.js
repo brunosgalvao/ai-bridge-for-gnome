@@ -5,11 +5,13 @@ import Meta from 'gi://Meta';
 import Shell from 'gi://Shell';
 import St from 'gi://St';
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
+import * as MessageTray from 'resource:///org/gnome/shell/ui/messageTray.js';
 import * as PanelMenu from 'resource:///org/gnome/shell/ui/panelMenu.js';
 import {Extension, gettext as _} from 'resource:///org/gnome/shell/extensions/extension.js';
 import {Criatura} from './criatura.js';
 
 const APP_ID = 'local.WidgetIA';
+const INSTALAR = 'sudo dnf install python3-gobject gtk4 libadwaita vte291-gtk4 pipewire-utils';
 const MARGEM = 24;
 const FOLGA = 12;
 const FOLGA_BARRA = 4;
@@ -81,6 +83,9 @@ export default class WidgetIA extends Extension {
 
     disable() {
         Main.wm.removeKeybinding('atalho');
+        if (this._conferencia)
+            GLib.source_remove(this._conferencia);
+        this._conferencia = 0;
         global.display.disconnectObject(this);
         global.window_manager.disconnectObject(this);
         Gio.bus_unwatch_name(this._nome);
@@ -362,8 +367,42 @@ export default class WidgetIA extends Extension {
 
     _abrir() {
         const cmd = `/usr/bin/python3 ${GLib.shell_quote(`${this.path}/widget.py`)}`;
-        Gio.AppInfo.create_from_commandline(cmd, 'AI Bridge for GNOME', Gio.AppInfoCreateFlags.NONE)
-            .launch([], global.create_app_launch_context(0, -1));
+        try {
+            Gio.AppInfo.create_from_commandline(cmd, 'AI Bridge for GNOME', Gio.AppInfoCreateFlags.NONE)
+                .launch([], global.create_app_launch_context(0, -1));
+        } catch {
+            this._avisarFalta();
+            return;
+        }
+        // Não abriu? Só então confere se falta algum componente do sistema.
+        if (this._conferencia)
+            return;
+        this._conferencia = GLib.timeout_add_seconds(GLib.PRIORITY_DEFAULT, 3, () => {
+            this._conferencia = 0;
+            if (!this._vivo) {
+                const proc = Gio.Subprocess.new(['/usr/bin/python3', `${this.path}/widget.py`, '--conferir'],
+                    Gio.SubprocessFlags.STDERR_SILENCE);
+                proc.wait_async(null, () => {
+                    if (!proc.get_successful() && this._settings)
+                        this._avisarFalta();
+                });
+            }
+            return GLib.SOURCE_REMOVE;
+        });
+    }
+
+    _avisarFalta() {
+        const source = MessageTray.getSystemSource();
+        const aviso = new MessageTray.Notification({
+            source,
+            title: _('A component is missing to open the conversation'),
+            body: _('On Fedora, run this in the terminal: %s').replace('%s', INSTALAR),
+            iconName: 'dialog-warning-symbolic',
+            urgency: MessageTray.Urgency.CRITICAL,
+        });
+        aviso.addAction(_('Copy command'), () =>
+            St.Clipboard.get_default().set_text(St.ClipboardType.CLIPBOARD, INSTALAR));
+        source.addNotification(aviso);
     }
 
     _mudouVida(vivo) {

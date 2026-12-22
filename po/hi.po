@@ -302,3 +302,12 @@ msgstr "काला"
 
 msgid "Claude Code and other AIs on your desktop"
 msgstr "आपके डेस्कटॉप पर Claude Code और अन्य AI"
+
+msgid "A component is missing to open the conversation"
+msgstr "बातचीत खोलने के लिए एक घटक नहीं है"
+
+msgid "On Fedora, run this in the terminal: %s"
+msgstr "Fedora पर टर्मिनल में यह चलाएँ: %s"
+
+msgid "Copy command"
+msgstr "कमांड कॉपी करें"

@@ -5,7 +5,7 @@ aqui=$(cd "$(dirname "$0")" && pwd)
 dados=${XDG_DATA_HOME:-$HOME/.local/share}
 destino=$dados/gnome-shell/extensions/widget-ia@local
 
-command -v msgfmt glib-compile-schemas pw-play >/dev/null && python3 - <<'PY' || { echo "Missing components. On Fedora: sudo dnf install python3-gobject gtk4 libadwaita vte291-gtk4 pipewire-utils gettext"; exit 1; }
+command -v msgfmt glib-compile-schemas pw-play >/dev/null && python3 - 2>/dev/null <<'PY' || { echo "Missing components. On Fedora: sudo dnf install python3-gobject gtk4 libadwaita vte291-gtk4 pipewire-utils gettext"; exit 1; }
 import gi
 gi.require_version("Gtk", "4.0"); gi.require_version("Adw", "1"); gi.require_version("Vte", "3.91")
 from gi.repository import Adw, Gtk, Vte
