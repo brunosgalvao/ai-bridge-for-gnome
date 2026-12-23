@@ -311,3 +311,9 @@ msgstr "Fedora पर टर्मिनल में यह चलाएँ: %s
 
 msgid "Copy command"
 msgstr "कमांड कॉपी करें"
+
+msgid "Hide when you click outside"
+msgstr "बाहर क्लिक करने पर छिपाएँ"
+
+msgid "When off, it only hides with the ball, the – button or the shortcut"
+msgstr "बंद होने पर वह केवल गेंद, – बटन या शॉर्टकट से छिपती है"

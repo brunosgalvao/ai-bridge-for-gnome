@@ -9,6 +9,7 @@ Extensão do GNOME: uma bolinha na barra do topo que abre o Claude Code (e outra
 - **Sons** de resposta pronta e de pedido de permissão: Configurações → Uso. Arquivos em `extensao/sons/`.
 - **Velocidade** de abrir e de esconder: Configurações → Uso.
 - **Clique na bolinha** ou **Super+C**: abre ou esconde a conversa; se ela estiver coberta, traz para a frente. Se alguma IA terminou ou pediu permissão, vai direto para a aba dela. Escondida, ela continua viva.
+- **Clicar fora** da conversa também a esconde. Para desligar: Configurações → Uso → Esconder ao clicar fora.
 - **–** esconde (a conversa continua). **X** fecha e encerra; para retomar, `/resume`.
 - A conversa não aparece na dock, no Alt+Tab nem na grade de aplicativos: só pela bolinha.
 - **Arrastar a bolinha**: muda de lugar, e a conversa vai junto. Para separar: Configurações → Uso → Conversa solta. **Botão direito**: configurações (tema, conexão, uso).

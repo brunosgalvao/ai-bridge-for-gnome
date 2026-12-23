@@ -334,6 +334,8 @@ export default class Preferencias extends ExtensionPreferences {
             _('When off, only the one in the bar appears at login'))));
         grupo.add(some(this._chave(s, 'bolinha-sempre-visivel', _('Ball always on top'),
             _('When off, it stays on the desktop, behind the windows'))));
+        grupo.add(this._chave(s, 'esconder-ao-clicar-fora', _('Hide when you click outside'),
+            _('When off, it only hides with the ball, the – button or the shortcut')));
         grupo.add(some(this._chave(s, 'conversa-solta', _('Detached conversation'),
             _('When off, it always opens next to the ball and follows it'))));
         grupo.add(this._chave(s, 'abrir-com-sistema', _('Open the conversation at login'),

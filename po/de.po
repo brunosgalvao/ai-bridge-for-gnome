@@ -311,3 +311,9 @@ msgstr "Unter Fedora im Terminal ausführen: %s"
 
 msgid "Copy command"
 msgstr "Befehl kopieren"
+
+msgid "Hide when you click outside"
+msgstr "Bei Klick außerhalb ausblenden"
+
+msgid "When off, it only hides with the ball, the – button or the shortcut"
+msgstr "Wenn aus, wird sie nur über die Kugel, die Schaltfläche – oder das Tastenkürzel ausgeblendet"

@@ -311,3 +311,9 @@ msgstr "在 Fedora 上,请在终端中运行:%s"
 
 msgid "Copy command"
 msgstr "复制命令"
+
+msgid "Hide when you click outside"
+msgstr "点击外部时隐藏"
+
+msgid "When off, it only hides with the ball, the – button or the shortcut"
+msgstr "关闭时,只能通过小球、– 按钮或快捷键隐藏"

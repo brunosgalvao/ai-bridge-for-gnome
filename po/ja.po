@@ -311,3 +311,9 @@ msgstr "Fedora では、端末で次を実行してください: %s"
 
 msgid "Copy command"
 msgstr "コマンドをコピー"
+
+msgid "Hide when you click outside"
+msgstr "外側をクリックしたら隠す"
+
+msgid "When off, it only hides with the ball, the – button or the shortcut"
+msgstr "オフにすると、ボール、– ボタン、ショートカットでのみ隠れます"

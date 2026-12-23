@@ -311,3 +311,9 @@ msgstr "Fedora에서는 터미널에서 다음을 실행하세요: %s"
 
 msgid "Copy command"
 msgstr "명령 복사"
+
+msgid "Hide when you click outside"
+msgstr "바깥을 클릭하면 숨기기"
+
+msgid "When off, it only hides with the ball, the – button or the shortcut"
+msgstr "끄면 공, – 버튼 또는 단축키로만 숨겨집니다"

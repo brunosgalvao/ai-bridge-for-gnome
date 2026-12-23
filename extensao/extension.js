@@ -16,6 +16,7 @@ const MARGEM = 24;
 const FOLGA = 12;
 const FOLGA_BARRA = 4;
 const ARRASTO_MINIMO = 6;
+const BOTOES = Clutter.ModifierType.BUTTON1_MASK | Clutter.ModifierType.BUTTON2_MASK | Clutter.ModifierType.BUTTON3_MASK;
 
 // Só abre sozinho uma vez por sessão, não a cada desbloqueio de tela.
 let jaAbriu = false;
@@ -53,10 +54,17 @@ export default class WidgetIA extends Extension {
 
         global.display.connectObject(
             'window-created', (_d, win) => this._novaJanela(win),
+            'notify::focus-window', () => this._mudouFoco(),
             'grab-op-end', (_d, win) => this._guardar(win), this);
         global.window_manager.connectObject(
             'map', (_wm, actor) => this._sairDaBolinha(actor),
             'destroy', (_wm, actor) => this._entrarNaBolinha(actor), this);
+        global.stage.connectObject('captured-event', (_s, ev) => {
+            if ((ev.type() === Clutter.EventType.BUTTON_PRESS || ev.type() === Clutter.EventType.TOUCH_BEGIN) &&
+                this._ficaFora(global.stage.get_event_actor(ev)))
+                this._clicouFora();
+            return Clutter.EVENT_PROPAGATE;
+        }, this);
         Main.layoutManager.connectObject('monitors-changed',
             () => this._posicionarBolinha(), this);
         for (const chave of ['tema', 'tamanho-bolinha', 'tamanho-barra', 'bolinha-escura', 'simbolo-da-ia'])
@@ -86,8 +94,12 @@ export default class WidgetIA extends Extension {
         if (this._conferencia)
             GLib.source_remove(this._conferencia);
         this._conferencia = 0;
+        if (this._espera)
+            GLib.source_remove(this._espera);
+        this._espera = 0;
         global.display.disconnectObject(this);
         global.window_manager.disconnectObject(this);
+        global.stage.disconnectObject(this);
         Gio.bus_unwatch_name(this._nome);
         this._foto?.destroy();
         Main.layoutManager.disconnectObject(this);
@@ -648,6 +660,52 @@ export default class WidgetIA extends Extension {
         } else {
             this._esconder();
         }
+    }
+
+    // Clicou fora: espera soltar o botão e guarda a conversa. Soltar dentro dela é arrastar um arquivo.
+    _clicouFora() {
+        if (this._espera)
+            return;
+        this._espera = GLib.timeout_add(GLib.PRIORITY_DEFAULT, 30, () => {
+            const [x, y, mods] = global.get_pointer();
+            if (mods & BOTOES)
+                return GLib.SOURCE_CONTINUE;
+            this._espera = 0;
+            const win = this._win;
+            if (!win || win.minimized || this._escondendo === win)
+                return GLib.SOURCE_REMOVE;
+            const r = win.get_frame_rect();
+            if (x >= r.x && x < r.x + r.width && y >= r.y && y < r.y + r.height)
+                win.activate(global.get_current_time());
+            else
+                this._esconder();
+            return GLib.SOURCE_REMOVE;
+        });
+    }
+
+    // Os cliques em outras janelas não passam pelo palco do GNOME: o sinal é elas ganharem o foco.
+    _mudouFoco() {
+        const foco = global.display.focus_window;
+        if (foco && global.get_pointer()[2] & BOTOES && this._ficaFora(foco.get_compositor_private()))
+            this._clicouFora();
+    }
+
+    _ficaFora(alvo) {
+        const win = this._win;
+        // Com algo modal aberto (captura de tela, menus), o clique não é para sair da conversa.
+        if (!win || win.minimized || this._escondendo === win || Main.modalCount > 0 ||
+            !this._settings.get_boolean('esconder-ao-clicar-fora'))
+            return false;
+        for (const nosso of [this._bolinha, this._botao, Main.layoutManager.keyboardBox]) {
+            if (alvo && nosso?.contains(alvo))
+                return false;
+        }
+        while (alvo && !(alvo instanceof Meta.WindowActor))
+            alvo = alvo.get_parent();
+        const outra = alvo?.meta_window;
+        // Os menus e diálogos da conversa e a janela de configurações fazem parte dela.
+        return !outra || !(outra === win || win.is_ancestor_of_transient(outra) ||
+            outra.get_wm_class() === 'org.gnome.Shell.Extensions');
     }
 
     _esconder() {

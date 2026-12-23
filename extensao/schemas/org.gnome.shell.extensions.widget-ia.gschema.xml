@@ -54,6 +54,9 @@
     <key name="bolinha-escura" type="b">
       <default>false</default>
     </key>
+    <key name="esconder-ao-clicar-fora" type="b">
+      <default>true</default>
+    </key>
     <key name="conversa-solta" type="b">
       <default>false</default>
     </key>

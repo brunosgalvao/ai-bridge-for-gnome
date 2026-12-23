@@ -311,3 +311,9 @@ msgstr "في Fedora، شغّل هذا في الطرفية: %s"
 
 msgid "Copy command"
 msgstr "نسخ الأمر"
+
+msgid "Hide when you click outside"
+msgstr "الإخفاء عند النقر خارجها"
+
+msgid "When off, it only hides with the ball, the – button or the shortcut"
+msgstr "عند الإيقاف لا تُخفى إلا بالكرة أو زر – أو الاختصار"
